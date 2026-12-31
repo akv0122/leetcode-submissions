@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/akv0122/leetcode-submissions/tree/master/0001-two-sum) |
+| [0014-longest-common-prefix](https://github.com/akv0122/leetcode-submissions/tree/master/0014-longest-common-prefix) |
 | [0035-search-insert-position](https://github.com/akv0122/leetcode-submissions/tree/master/0035-search-insert-position) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/akv0122/leetcode-submissions/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/akv0122/leetcode-submissions/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -40,4 +41,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/akv0122/leetcode-submissions/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## String
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/akv0122/leetcode-submissions/tree/master/0014-longest-common-prefix) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/akv0122/leetcode-submissions/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
